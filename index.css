@@ -1,0 +1,765 @@
+
+
+@media(max-width:767px) {
+    body {
+        padding-top: 80px;
+    }
+}
+.navbar {
+    margin-bottom: 0 !important;
+}
+ 
+.navbar-collapse {
+    margin-top: 20px;
+}
+
+.navbar-color {
+    background: #fdf9f6!important;
+    padding-bottom: 20px;
+    box-shadow: 0 5px 3px rgba(0, 0, 0, 0.051); 
+   
+}
+
+.hover-huruf > li > a{
+    position:relative;
+}
+
+.hover-huruf > li.active > a::after{
+    content:"";
+    position:absolute;
+    left:50%;
+    bottom:5px;
+    width:0;
+    height:3px;
+    background:#312723;
+    border-radius:10px;
+}
+.hover-huruf > li.active > a::after{
+    width:80%;
+}
+
+.hover-huruf > li > a {
+    color: #312723;
+    transition: 0.3s;
+}
+
+.hover-huruf > li > a::after{
+    content:"";
+    position:absolute;
+    left:50%;
+    bottom:5px;
+    width:0;
+    height:3px;
+    background:#312723;
+    border-radius:10px;
+    transition:all .3s ease;
+    transform:translateX(-50%);
+}
+
+.hover-huruf > li > a:hover::after{
+   width:80%;
+}
+
+.navbar-brand {
+    margin-left: 10px;
+    padding-top: 0 !important;
+}
+
+.navbar-toggle .icon-bar {
+    background-color: rgb(65, 120, 150);
+}
+
+.navbar-header {
+    margin-top: 20px;
+}
+
+.navbar-brand img {
+    width: 180px;
+    margin-top: -65px;
+    margin-left: -40px;
+}
+
+.container-fluid {
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.dropdown-menu{
+    background:#f7f1ea;
+    border:1px solid #ddd;
+	border-radius:20px ;
+    transition: 0.3s ease;
+}
+
+.dropdown-menu > li > a {
+  margin-top: 5px;
+   color: #3d2e2a;
+   border-radius: 10px;
+   transition: 0.3s ease;
+}
+.dropdown-menu > li > a:hover{
+   background-color: #3d2e2a;
+   color: #fcf9f5;
+   border-radius: 10px;
+    transform:scale(1.05);
+}
+.page-header-section {
+    background: #f7f1ea;
+    padding: 60px 0;
+    margin-top: 90px;
+}
+      
+.hero-section {
+    position: relative;
+    background: url('image/ruangan (5).jpg');
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 120px 0 80px;
+}
+
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(to right, rgba(49, 39, 35, 0.85) 0%, rgba(49, 39, 35, 0.4) 70%, rgba(49, 39, 35, 0) 100%);
+    z-index: 1;
+}
+
+.hero-section .container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-section h1 {
+    font-weight: 700;
+    font-size: 60px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #ffffff;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.hero-section h1 em{
+    color: #c4a96a;
+    font-style: normal;
+}
+.hero-section p {
+    font-size: 18px;
+    line-height: 1,2;
+    margin-bottom: 30px;
+    max-width: 600px;
+    color: #fcf9f4;
+    font-family: 'plusjakartasans', sans-serif; 
+}
+.tengah p{
+    margin-top: 150px;
+    font-family: 'plusjakartasans', sans-serif;
+    font-size:20px ;
+
+}
+.konten h2{
+    font-family: 'Cormorant Garamond', serif;
+    font-size:35px ;
+}
+.konten h3{
+    font-family: 'plusjakartasans', sans-serif;
+    font-size:20px ;
+    color:#c4a96a ;
+    font-weight: bold;
+}
+.konten p{
+    font-family: 'plusjakartasans', sans-serif;
+    font-size:18px ;
+}
+.strip {
+    display: flex;
+    align-items: center;
+    gap: 25px; 
+    margin-bottom: 30px;
+    margin-left: 120px; 
+    margin-top: 40px;
+}
+
+.strip span {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    background: #c9b28a;
+    border-radius: 50%;
+    position: relative;
+}
+
+.strip span::before,
+.strip span::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 100px;
+    height: 1px;
+    background: #c9b28a;
+}
+
+.strip span::before {
+    right: 20px;
+}
+
+.strip span::after {
+    left: 20px;
+}
+
+.halaman-section {
+    background: #fcf8f3;
+    
+}
+
+.halaman-section h1 {
+    font-size: 45px;
+    color: #3d2e2a !important;
+    font-family: 'Cormorant Garamond', serif;
+    line-height: 1.2;
+    margin-top: 50px;
+    text-align: left;
+}
+
+.foto{
+    transition: .3s ease;
+    margin-top: 30px;
+    
+}
+.foto img{
+    transition: .3s ease;
+    width: 570px;
+    height: 600px;
+    margin-right:30px;
+    display: flex;
+    border-radius: 5px;
+    
+}
+.foto img:hover{
+    transform: translateY(-6px);
+    box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+}
+.no-padding{
+    padding-left:0;
+    padding-right:0;
+}
+
+.teks{
+    font-family: 'plusjakartasans' sans-serif;
+    font-size: 20px;
+    text-align: left;
+    margin-top: 30px;
+}   
+
+.layanan-section {
+    padding: 90px 0;
+    background:  #f8f2eb;
+   
+}
+
+.section-header {
+    margin-bottom: 50px;
+}
+
+.section-header h2 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #312723;
+    margin-bottom: 12px;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.section-header p {
+    color: #6e5f5a;
+    font-size: 15px;
+    max-width: 500px;
+    font-family: 'plusjakartasans' sans-serif;
+}
+
+.card-layanan {
+    background: #fdf9f6;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: all 0.35s ease;
+    border: 1px solid #f0e8df;
+    margin-bottom: 30px;
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    font-family: 'Cormorant Garamond', serif;
+
+}
+
+.card-layanan:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 50px rgba(49,39,35,0.14);
+    text-decoration: none;
+    color: inherit;
+    border-color: #c9a96e;
+}
+
+.card-layanan-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-layanan-body {
+    padding: 22px 24px 26px;
+}
+
+.card-layanan-icon {
+    width: 44px;
+    height: 44px;
+    background: #312723;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+}
+
+.card-layanan-icon .glyphicon {
+    color: #c9a96e;
+    font-size: 20px;
+}
+
+.card-layanan h3 {
+    font-size: 25px;
+    font-weight: 700;
+    color: #312723;
+    margin: 0 0 10px;
+    font-family: 'plusjakartasans' sans-serif;
+}
+
+.card-layanan p {
+    font-size: 18px;
+    color: #7a6c66;
+    margin: 0;
+    line-height: 1.6;
+    font-family: 'plusjakartasans' sans-serif;
+}
+
+.card-layanan-arrow {
+    display: inline-block;
+    margin-top: 16px;
+    font-size: 13px;
+    color: #c9a96e;
+    font-weight: 700px;
+    font-family: 'plusjakartasans' sans-serif;
+}
+
+.beforeafter{
+   
+    background: #f8f2eb;
+
+}
+.garis{
+    width:100%;
+    height:1px;
+    background:#000000;
+    margin:40px 0;
+}
+.before h3{
+    color:#c9a96e;
+    font-family:'Cormorant Garamond', serif;
+}
+.before img{
+    height: 300px;
+    width: 555px;
+}
+.after img{
+    height: 300px;
+    width: 555px;
+}
+
+.after h3{
+    color:#c9a96e;
+    font-family:'Cormorant Garamond', serif;
+
+}
+.button-s1{
+    background:#c9a96e;
+    display: block;
+    color: #312723;
+    text-align: center;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 13px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: all 0.3s;
+    border: 2px solid #c9a96e;
+    width: 60%;
+    margin-top: 10px;
+    margin-left: 60px;
+   
+}
+.button-s1:hover {
+    background: transparent;
+    color: #c9a96e;
+    text-decoration: none;
+}
+.button-s{
+    background:#c9a96e;
+    display: block;
+    color: #312723;
+    text-align: center;
+    font-weight: 700;
+    font-size: 14px;
+    padding: 13px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: all 0.3s;
+    border: 2px solid #c9a96e;
+    width: 60%;
+    margin-top: 10px;
+    margin-left: 240px;
+}
+.button-s:hover {
+    background: transparent;
+    color: #c9a96e;
+    text-decoration: none;
+}
+.lokasi{
+    padding: 200px;
+}
+.lokasi h2{
+    font-size: 40px;
+    font-family: 'Cormorant Garamond', serif;
+    text-align: center;
+    margin-top: 80px;
+}
+.lokasi h1{
+    font-size: 50px;
+    font-family: 'Cormorant Garamond', serif;
+    text-align: center;
+    color: #c4a96a;
+}
+.map-full{
+    width:100%;
+    height:400px;
+    border:0;
+    display:block;
+}
+.footer {
+    background: #3d2e2a;
+    color: rgba(255,255,255,0.7);
+    padding: 70px 0 30px;
+}
+
+.footer-brand {
+    font-size: 28px;
+    color: white;
+    font-weight: 700;
+    margin-bottom: 16px;
+    margin-top: 0;
+    
+}
+.footer-brand img{
+     width: 300px;
+    margin-top: -45px;
+    margin-left: -70px;
+}
+   
+
+.footer-desc {
+    font-size: 18px;
+    line-height: 1.8;
+    color: rgba(255,255,255,0.55);
+    max-width: 280px;
+    margin-bottom: 50px;
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+}
+
+.footer-title {
+    color: white;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    position: relative;
+    font-family: 'plusjakartasans' sans-serif;
+}
+
+.footer-title::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 30px;
+    height: 2px;
+    background: #f7f1ea;
+}
+.margin{
+    margin-top:40px;
+    
+}
+.footer-links {
+    list-style: none;
+    margin-top: 8px;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+    margin-left: -20px;
+}
+
+.footer-links a {
+    color: rgba(255,255,255,0.55);
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+    display: inline-block;
+    font-family: 'plusjakartasans' sans-serif;
+}
+
+.footer-links a:hover { 
+    color: rgb(255, 255, 255);
+    transform: translateY(-6px);
+
+}
+
+.footer-contact-item {
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+    margin-bottom: 14px;
+    font-size: 14px;
+    color: rgba(255,255,255,0.55);
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 13px;
+    color: rgba(255,255,255,0.35);
+}
+
+
+
+@media (max-width:767px){
+
+
+     .navbar-brand img{
+        width:140px;
+        margin-left:0;
+        margin-top:-45px;
+    }
+    .kiri p{
+        margin-top: 50px;
+        font-size: 15px;
+    }
+    .kiri h1{
+    
+        font-size: 35px;
+    }
+     .kanan .konten p{
+        font-size: 14px;
+    }
+    .kanan .konten h2{
+        font-size: 30px;
+    }
+
+    .hero-section {
+        min-height: 70vh;
+        padding: 80px 0 60px;
+    }
+    .hero-section h1 {
+        font-size: 36px;
+    }
+    .hero-section p {
+        font-size: 16px;
+    }
+    .atas{
+        order: 1;
+    }
+    .tengah{
+        order: 2;
+    }
+    .bawah{
+        order: 3;
+    }
+   .lokasi{
+    padding: 0;
+   }
+   .button-s{
+     margin-left:90px !important;
+   }
+   .beforeafter img{
+    height: 230px;
+   }
+
+}
+
+@font-face {
+    font-family: 'plusjakartasans';
+    src: url('fonts/PlusJakartaSans-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'plusjakartasans';
+    src: url('fonts/PlusJakartaSans-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+    }
+@font-face {
+    font-family: 'Cormorant Garamond';
+    src: url('fonts/CormorantGaramond-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-style: normal;
+    }
+
+@font-face {
+    font-family: 'Cormorant Garamond';
+    src: url('fonts/CormorantGaramond-Medium.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Cormorant Garamond';
+    src: url('fonts/CormorantGaramond-SemiBold.ttf') format('truetype');
+    font-weight: 600;
+    font-style: normal;
+}
+
+@keyframes slideDownFade {
+    0% {
+        opacity: 0;
+        transform: translateY(-100%); 
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);   
+    }
+}
+
+@keyframes slideUpFade {
+    0% {
+        opacity: 0;
+        transform: translateY(40px); 
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0); 
+    }
+}
+
+
+@keyframes fadeIn {
+    0% { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+
+.navbar {
+    opacity: 0; 
+    animation: slideDownFade 0.8s ease-out forwards;
+    animation-delay: 0.2s; 
+}
+
+
+.hero-section h1,
+.hero-section p {
+    opacity: 0; 
+    animation-name: slideUpFade;
+    animation-duration: 1s; 
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards; 
+}
+
+
+.page-header-section h1,
+.page-header-section small,
+.page-header-section span,
+.about-strip h2,
+.about-strip p,
+.about-strip img{
+    animation-delay: 0.6s; 
+    opacity: 0; 
+    animation-name: slideUpFade;
+    animation-duration: 1s; 
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards; 
+}
+.about-strip h2{
+      animation-delay: 0.8s; 
+}
+.about-strip p{
+      animation-delay: 0.8s; 
+}
+.about-strip img{
+      animation-delay: 0.8s; 
+}
+.dokter-section,
+.page,
+.beforeafter{
+    animation-delay: 0.6s; 
+    opacity: 0; 
+    animation-name: slideUpFade;
+    animation-duration: 1s; 
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards; 
+}
+.beforeafter{
+    animation-delay: 0.8s; 
+}
+.page-hero small,
+.page-hero h1,
+.page-hero p{
+    opacity: 0; 
+    animation-name: slideUpFade;
+    animation-duration: 1s; 
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards; 
+}
+.page-hero small{
+    animation-delay: 0.6s; 
+}
+.page-hero h1{
+    animation-delay: 0.6s; 
+}
+.page-hero p{
+    animation-delay: 0.8s; 
+}
+.contact-hero small,
+.contact-hero h1,
+.contact-hero p,
+.contact-hero .contact-btn,
+.contact-hero .glyphicon-glyphicon-earphone{
+    opacity: 0; 
+    animation-name: slideUpFade;
+    animation-duration: 1s; 
+    animation-timing-function: ease-out;
+    animation-fill-mode: forwards; 
+}
+.contact-hero small{
+    animation-delay: 0.6s; 
+}
+.contact-hero h1{
+    animation-delay: 0.6s; 
+}
+.contact-hero p{
+    animation-delay: 0.8s; 
+}   
+.contact-hero .contact-btn{
+    animation-delay: 0.8s; 
+}
+.contact-hero .glyphicon .glyphicon-earphone{
+    animation-delay: 0.8s; 
+}

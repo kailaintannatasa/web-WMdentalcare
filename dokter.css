@@ -1,0 +1,205 @@
+
+.dokter-hero {
+    background: #fcf9f5;
+    padding: 64px 0 50px;
+    
+}
+
+
+.dokter-featured {
+    background: #f8f2eb;
+    border-radius: 20px;
+    border: 1px solid #ede4d9;
+    overflow: hidden;
+    box-shadow: 0 8px 40px rgba(49,39,35,0.08);
+    margin-bottom: 60px;
+}
+
+.dokter-featured-img {
+    width: 100%;
+    height: 100%;
+    min-height: 520px;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+}
+
+.dokter-featured-body {
+    padding: 48px 44px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+}
+
+.dokter-featured-body h2 {
+    font-size: 34px;
+    font-weight: 700;
+    color: #312723;
+    margin: 0 0 6px;
+    line-height: 1.15;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.dokter-featured-body .spesialis {
+    font-size: 16px;
+    color: #c9a96e;
+    font-weight: 600;
+    margin-bottom: 20px;
+    display: block;
+}
+
+.dokter-featured-body p {
+    font-size: 15px;
+    color: #6e5f5a;
+    line-height: 1.8;
+    margin-bottom: 28px;
+    font-family: 'plusjakartasans' sans-serif;
+}
+
+.keahlian-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 32px;
+}
+
+.keahlian-tag {
+    background: #f0e8df;
+    color: #312723;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 6px 14px;
+    border-radius: 50px;
+    letter-spacing: 0.2px;
+}
+
+.dokter-info-row {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-top: 1px solid #f0e8df;
+    padding-top: 26px;
+}
+
+.dokter-info-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 14px;
+    color: #6e5f5a;
+}
+
+.dokter-info-item .glyphicon {
+    color: #c9a96e;
+    font-size: 14px;
+    margin-top: 2px;
+    flex-shrink: 0;
+}
+
+.dokter-info-item strong {
+    color: #312723;
+}
+
+.section-lain {
+    padding: 0 0 80px;
+    background: #fff;
+}
+
+.section-lain-header {
+    margin-bottom: 36px;
+}
+
+.section-lain-header h3 {
+    font-size: 26px;
+    font-weight: 700;
+    color: #312723;
+    margin-bottom: 8px;
+}
+
+.section-lain-header p {
+    font-size: 15px;
+    color: #7a6c66;
+    font-family: 'plusjakartasans' sans-serif;
+}
+
+
+.card-dokter-mini {
+    background: #fdf9f6;
+    border-radius: 14px;
+    border: 1px solid #ede4d9;
+    overflow: hidden;
+    margin-bottom: 28px;
+    transition: all 0.3s ease;
+}
+
+.card-dokter-mini:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 45px rgba(49,39,35,0.12);
+    border-color: #c9a96e;
+}
+
+.card-dokter-mini img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    object-position: top;
+    display: block;
+}
+
+.card-dokter-mini-body {
+    padding: 20px 22px 24px;
+}
+
+.card-dokter-mini h4 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #312723;
+    margin: 0 0 4px;
+}
+
+.card-dokter-mini .mini-spesialis {
+    font-size: 12px;
+    color: #c9a96e;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.card-dokter-mini p {
+    font-size: 13px;
+    color: #7a6c66;
+    margin: 0 0 14px;
+    line-height: 1.6;
+}
+
+.mini-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.mini-tag {
+    background: #f0e8df;
+    color: #312723;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+
+
+@media (max-width: 767px) {
+    .dokter-featured-body {
+        padding: 30px 24px;
+    }
+    .dokter-featured-body h2 {
+        font-size: 26px;
+    }
+    .dokter-featured-img {
+        min-height: 360px;
+    }
+
+}

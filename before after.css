@@ -1,0 +1,60 @@
+
+
+
+    .page{
+        margin-top: 90px;
+        background-color: #fcf8f3;
+    }
+
+    .col-md-12 h2{
+        font-family: 'Cormorant Garamond', serif;
+        text-align: center;
+
+    }
+    .beforeafter{
+        margin-bottom: 50px;
+    }
+
+
+
+
+@media (max-width:767px){
+
+
+     .before img{
+        width:362px !important;
+        height: 190px;
+        
+    }
+
+    .after img{
+        width:362px;
+        height: 190px;
+        
+    }
+
+     .before{
+       margin-left: 6px;
+        
+    }
+
+    .after{
+       margin-left: 6px;
+        margin-bottom: 20px;
+    }
+ 
+     .pagehead{
+        margin-top: 0px;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
